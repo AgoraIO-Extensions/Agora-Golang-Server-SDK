@@ -325,6 +325,7 @@ con.PushVideoFrame(frame)
 
 ### 2026.12.22 Release 2.4.23 version
 - **RTC SDK Update**：Upgraded the RTC SDK to 44.33.5, which fixes an issue where areaCode and profile were not applied at initialization.
+- **New API**: Added `RtcConnection.SetLocalDownlinkBandwidth(bandwidthKbps int) int` to manually set the total local downlink bandwidth in kbps. The valid range is `0–65535`; setting it to `0` restores the measured downlink bandwidth. This method takes effect only when the local user is a broadcaster and adjusts remote publishers' sending bitrate.
 
 ## 2026.10.13 Release 2.4.22 version
 - **RTC SDK Update**：update rtc sdk to 44.33, support 265 encoder. NOTE: For H.265 codec usage, please contact Agora!!！

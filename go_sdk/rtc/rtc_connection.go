@@ -853,6 +853,21 @@ func (conn *RtcConnection) RenewToken(token string) int {
 	return int(C.agora_rtc_conn_renew_token(conn.cConnection, cToken))
 }
 
+// SetLocalDownlinkBandwidth sets the total downlink bandwidth in kbps to adjust
+// remote publishers' sending bitrate. It takes effect only for broadcasters.
+// The valid range is [0, 65535]; 0 restores the measured downlink bandwidth.
+// It returns 0 on success, -1 for an invalid connection, -2 for an invalid
+// bandwidth, or the negative error code returned by the SDK.
+func (conn *RtcConnection) SetLocalDownlinkBandwidth(bandwidthKbps int) int {
+	if conn == nil || conn.cConnection == nil {
+		return -1
+	}
+	if bandwidthKbps < 0 || bandwidthKbps > 65535 {
+		return -2
+	}
+	return int(C.agora_rtc_conn_set_local_downlink_bandwidth(conn.cConnection, C.int(bandwidthKbps*1000)))
+}
+
 func (conn *RtcConnection) createDataStream(reliable bool, ordered bool) (int, int) {
 	if conn.cConnection == nil {
 		return -1, -1
