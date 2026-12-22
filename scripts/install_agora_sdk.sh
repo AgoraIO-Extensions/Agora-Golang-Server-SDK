@@ -117,6 +117,11 @@ linux_sdk="https://download.agora.io/sdk/release/shengwang_rtc_sdk.v4.6.31.134_2
 #date: 20261013 update sdk to 135 for 2.6.6
 linux_sdk="https://download.agora.io/sdk/release/shengwang_rtc_sdk.v4.6.31.135_28737_SERVER_20260930_1604_1321736_external-20260824_1848-3a.zip"
 
+#date: 20261222: update sdk to 138 for 2.6.7: for update areacode and profile when initializing
+linux_sdk="https://download.agora.io/sdk/release/shengwang_rtc_sdk.v4.6.31.138_29331_SERVER_20261222_1055_1445427_external-20260824_1848-3a.zip"
+arm_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk_aarch64-linux-gnu-v4.6.31.138_1445454_SERVER_20261222_111715-1445454.zip"
+mac_sdk="https://download.agora.io/sdk/release/agora_sdk_mac_v4.6.3.133_29773_FULL_20261222_1135_1445479_external_20251021_1427-3a.zip"
+
 if [[ $UNAME_S == Linux ]]; then
     OS=linux
 elif [[ $UNAME_S == Darwin ]]; then

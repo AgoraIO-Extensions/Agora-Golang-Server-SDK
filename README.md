@@ -327,6 +327,10 @@ Release Note:
 ```
 
 ---
+## 2026.12.22 发布 2.6.7 版本
+- **Update**：upgrade rtc sdkto v4.6.31.135_28737, which fixes an issue where areaCode and profile were not applied at initialization.
+- **Update**：update rtc sdk for arm64 and macOS
+
 ## 2026.05.13 Release Version 2.6.1
 - **Update**: Upgraded RTC SDK to 4.6.x.172. Fixed an issue where switching to the low stream could cause prolonged black screens due to an intra request bug for the low stream.
 
