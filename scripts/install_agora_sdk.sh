@@ -110,6 +110,9 @@ arm_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk_aarch64-linux-gnu-v
 # 265 and av1 encoder are supported by extension methods!
 linux_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk.v4.4.33.1_28748_SERVER_20261008_1133_ubuntu14_04_5_1333106_external-20260824_1848-3a.zip"
 
+#date: 20261222 update sdk to 33.5 which fix aeracode and channel when initialzie
+linux_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk.v4.4.33.5_29326_SERVER_20261221_1056_ubuntu14_04_5_1443890_external-20260824_1848-3a.zip"
+arm_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk_aarch64-linux-gnu-v4.4.33.5_1439632_SERVER_20261218_160217-1439632.zip"
 
 if [[ $UNAME_S == Linux ]]; then
     OS=linux

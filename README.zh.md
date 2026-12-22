@@ -347,6 +347,9 @@ How to run ut test:
 cd go_sdk/rtc
 CGO_ENABLED=1 go test -vet=off -v .
 
+### 2026.12.22 发布 2.4.23 版本
+- **RTC SDK 更新**：update rtc sdk to 44.33.5修改了初始化的时候，areacode,profile 不生效的问题
+
 ## 2026.10.13 发布 2.4.22 版本
 - **RTC SDK 更新**：update rtc sdk to 44.33, 支持265 编码。注意：如果要使用265 codec，请联系agora！！！！！
 - **示例与文档更新**：更新send_recv_yuv_pcm， 支持设置参数的命令行模式

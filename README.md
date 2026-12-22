@@ -323,6 +323,9 @@ con.PushVideoFrame(frame)
 
 ---
 
+### 2026.12.22 Release 2.4.23 version
+- **RTC SDK Update**：Upgraded the RTC SDK to 44.33.5, which fixes an issue where areaCode and profile were not applied at initialization.
+
 ## 2026.10.13 Release 2.4.22 version
 - **RTC SDK Update**：update rtc sdk to 44.33, support 265 encoder. NOTE: For H.265 codec usage, please contact Agora!!！
 - **Example & Documentation Updates**：update send_recv_yuv_pcm，  to configure codec from command line argus
