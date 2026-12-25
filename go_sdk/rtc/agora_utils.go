@@ -67,7 +67,7 @@ func NewAudioConsumer(pcmSender *AudioPcmDataSender, sampleRate int, channels in
 	}
 	
 
-	fmt.Printf("NewAudioConsumer, audioScenario: %d, isDirectMode: %d\n", pcmSender.audioScenario, consumer.IsDirectMode())
+	fmt.Printf("NewAudioConsumer, audioScenario: %d, isDirectMode: %t\n", pcmSender.audioScenario, consumer.IsDirectMode())
 
 	return consumer
 }

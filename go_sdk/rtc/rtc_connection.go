@@ -1615,7 +1615,7 @@ func (conn *RtcConnection) setApmFilterProperties(uid *C.char, cRemoteAudioTrack
 		fmt.Printf("Failed to set apm_config, error: %d\n", ret)
 		return -1
 	}
-	fmt.Println("*****APM config set:%s", configJSON)
+	fmt.Printf("*****APM config set:%s\n", configJSON)
 
 	// Enable dump
 	if agoraService.apmConfig.EnableDump {

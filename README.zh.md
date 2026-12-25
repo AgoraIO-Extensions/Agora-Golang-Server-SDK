@@ -296,6 +296,7 @@ con.PushVideoFrame(frame)
 
 ## 2026.12.25 发布 2.6.8 版本
 - **更新**：更新rtc sdk到v4.6.31.138版本，修改265不工作的问题
+- **变更**：删除 RTM `OnConnectionStateChanged` 回调，连接状态通知请使用 `OnLinkStateEvent`。
 
 ## 2026.12.22 发布 2.6.7 版本
 - **更新**：更新rtc sdk到v4.6.31.135_28737,修改在初始化的时候，areacode/profile 不生效的问题

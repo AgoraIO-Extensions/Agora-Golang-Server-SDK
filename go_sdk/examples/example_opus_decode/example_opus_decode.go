@@ -244,7 +244,7 @@ func main() {
 			fmt.Printf("*****User audio track state changed, uid %s, state %d, reason %d, elapsed %d\n", uid, state, reason, elapsed)
 		},
 		OnUserVideoTrackStateChanged: func(localUser *agoraservice.LocalUser, uid string, remoteAudioTrack *agoraservice.RemoteVideoTrack, state int, reason int, elapsed int) {
-			fmt.Printf("*****User video track state changed, uid %s\n", uid, state, reason, elapsed)
+			fmt.Printf("*****User video track state changed, uid %s, state %d, reason %d, elapsed %d\n", uid, state, reason, elapsed)
 		},
 	}
 

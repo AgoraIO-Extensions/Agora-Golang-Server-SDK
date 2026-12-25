@@ -269,7 +269,7 @@ func goOnUserAudioTrackSubscribed(cLocalUser unsafe.Pointer, uid *C.char, cRemot
 	if con != nil {
 		ret := con.initEncodedAudioFrameReceived(uid, cRemoteAudioTrack)
 		if ret != 0 {
-			fmt.Printf("initEncodedAudioFrameReceived failed, ret: %d, uid: %s, cRemoteAudioTrack: %p\n", ret, uid, cRemoteAudioTrack)
+			fmt.Printf("initEncodedAudioFrameReceived failed, ret: %d, uid: %s, cRemoteAudioTrack: %p\n", ret, C.GoString(uid), cRemoteAudioTrack)
 		}
 	}
 	if con == nil || con.localUserObserver == nil || con.localUserObserver.OnUserAudioTrackSubscribed == nil {
