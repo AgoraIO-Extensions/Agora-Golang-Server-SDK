@@ -294,6 +294,10 @@ con.PushVideoFrame(frame)
 	})
 ```
 
+## 2026.12.25 发布 2.6.8 版本
+- **更新**：更新rtc sdk到v4.6.31.138版本，修改265不工作的问题
+- **变更**：删除 RTM `OnConnectionStateChanged` 回调，连接状态通知请使用 `OnLinkStateEvent`。
+
 ## 2026.12.22 发布 2.6.7 版本
 - **更新**：更新rtc sdk到v4.6.31.135_28737,修改在初始化的时候，areacode/profile 不生效的问题
 - **更新**：同步支持arm 和macOS
@@ -351,6 +355,7 @@ con.PushVideoFrame(frame)
 	// 设置apm
 ```
 
+#
 ## 2026.05.13 发布 2.6.1 版本
 - **新更新**：更新rtc sdk到4.6.x.172, 修改切换到小流的时候，因为小流intra request的bug，导致长时间黑屏幕的问题。
 

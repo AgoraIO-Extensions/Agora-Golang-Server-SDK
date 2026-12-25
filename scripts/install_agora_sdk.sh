@@ -122,6 +122,9 @@ linux_sdk="https://download.agora.io/sdk/release/shengwang_rtc_sdk.v4.6.31.138_2
 arm_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk_aarch64-linux-gnu-v4.6.31.138_1445454_SERVER_20261222_111715-1445454.zip"
 mac_sdk="https://download.agora.io/sdk/release/agora_sdk_mac_v4.6.3.133_29773_FULL_20261222_1135_1445479_external_20251021_1427-3a.zip"
 
+#date: 20261225 update sdk to 139 for 2.6.8: fix some issues which 265 codec issues not support for arm64
+arm_sdk="https://download.agora.io/sdk/release/agora_rtc_sdk_aarch64-linux-gnu-v4.6.31.138_1450235_SERVER_20261225_140155-1450235.zip"
+
 if [[ $UNAME_S == Linux ]]; then
     OS=linux
 elif [[ $UNAME_S == Darwin ]]; then
