@@ -289,6 +289,9 @@ con.PushVideoFrame(frame)
 
 Release Note:
 
+## 2026.12.25 发布 2.6.8 版本
+- **Update**：update date rtc sdk to fix 265 can not work for arm64
+
 ## 2026.10.16 发布 2.6.6 版本
 - **Update**： updated RTC SDK to v4.6.31.135_28737
 - **Update&Change**： updated the VideoFrameObserver interface, adding callback parameters to obtain encoded video data and specify internal decoding properties such as rotation, mirror, etc.
